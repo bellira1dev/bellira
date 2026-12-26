@@ -41,3 +41,11 @@
 3. Баланс (в другом окне): `./bellira balance`
 
 Кошелёк создаётся сам в `~/bellira-wallet/wallet.json`.
+
+## Подключение через Yggdrasil
+1. Установите Yggdrasil: https://yggdrasil-network.github.io/installation.html
+2. Добавьте публичные узлы в Peers и запустите службу.
+3. Запустите узел (кавычки обязательны):
+   `./start.sh '[200:b848:b65d:ec33:be0:9ad7:8f4a:c5ad]:18233'`
+
+Первый узел пока работает на ноутбуке основателя и бывает выключен.
