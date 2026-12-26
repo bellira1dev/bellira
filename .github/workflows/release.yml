@@ -1,0 +1,36 @@
+name: release
+on:
+  push:
+    tags: ['v*']
+permissions:
+  contents: write
+jobs:
+  linux:
+    runs-on: ubuntu-22.04
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/checkout@v4
+        with:
+          repository: bellira1dev/bellira-node
+          ref: bellira
+          path: node
+      - run: sudo apt-get update && sudo apt-get install -y libclang-dev protobuf-compiler
+      - name: Build node
+        working-directory: node
+        run: cargo build --release --locked --features internal-miner --bin zebrad
+      - name: Build wallet
+        working-directory: wallet
+        run: cargo build --release
+      - name: Package
+        run: |
+          N=bellira-$GITHUB_REF_NAME-linux-x86_64
+          mkdir $N
+          cp node/target/release/zebrad wallet/target/release/bellira $N/
+          cp start.sh bellira.toml genesis.txt README.md $N/
+          cp node/LICENSE-MIT node/LICENSE-APACHE $N/
+          tar czf $N.tar.gz $N
+          sha256sum $N.tar.gz > $N.tar.gz.sha256
+      - name: Publish
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh release create "$GITHUB_REF_NAME" bellira-*.tar.gz* --prerelease --title "Bellira $GITHUB_REF_NAME" --notes "Тестовая сеть. Монеты ничего не стоят."

@@ -33,3 +33,11 @@
 1. В bellira.toml впишите свой адрес (для майнинга включите
    internal_miner) и адрес узла сети в initial_testnet_peers.
 2. ./target/release/zebrad -c bellira.toml start
+
+## Скачать и запустить (Linux x86_64, Ubuntu 22.04 и новее)
+1. Скачайте архив из раздела Releases и распакуйте:
+   `tar xzf bellira-*.tar.gz && cd bellira-*/`
+2. Запустите с адресом узла сети: `./start.sh IP:18233`
+3. Баланс (в другом окне): `./bellira balance`
+
+Кошелёк создаётся сам в `~/bellira-wallet/wallet.json`.
