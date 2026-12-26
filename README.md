@@ -19,6 +19,8 @@
 Разрешена трата награды майнинга на прозрачный адрес.
 
 ## Сборка узла
+    git clone -b bellira https://github.com/bellira1dev/bellira-node
+    cd bellira-node
     cargo build --release --features internal-miner --bin zebrad
 
 ## Кошелёк
