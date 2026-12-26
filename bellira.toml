@@ -1,0 +1,32 @@
+[network]
+network = "Testnet"
+initial_testnet_peers = []
+
+[network.testnet_parameters]
+network_name = "Bellira"
+network_magic = [190, 17, 26, 1]
+genesis_hash = "007ed54a0bd483a335a6a27406f9e26cbdaa72770fd0bdeaa2389526836ba354"
+slow_start_interval = 0
+disable_pow = false
+
+lockbox_disbursements = []
+ 
+[network.testnet_parameters.activation_heights]
+NU5 = 1
+
+[mining]
+internal_miner = false
+miner_address = "ВАШ_АДРЕС_tm"
+
+[rpc]
+listen_addr = "127.0.0.1:18232"
+
+[state]
+ephemeral = false
+
+[mempool]
+debug_enable_at_height = 0
+
+[[network.testnet_parameters.funding_streams]]
+height_range = { start = 1, end = 1680001 }
+recipients = [{ receiver = "MajorGrants", numerator = 13, addresses = ["t2HhXgGyoVYGVCUeLC1MpFm9c4VBX9m9mkt", "t2HhXgGyoVYGVCUeLC1MpFm9c4VBX9m9mkt", "t2HhXgGyoVYGVCUeLC1MpFm9c4VBX9m9mkt", "t2HhXgGyoVYGVCUeLC1MpFm9c4VBX9m9mkt", "t2HhXgGyoVYGVCUeLC1MpFm9c4VBX9m9mkt", "t2HhXgGyoVYGVCUeLC1MpFm9c4VBX9m9mkt", "t2HhXgGyoVYGVCUeLC1MpFm9c4VBX9m9mkt", "t2HhXgGyoVYGVCUeLC1MpFm9c4VBX9m9mkt", "t2HhXgGyoVYGVCUeLC1MpFm9c4VBX9m9mkt", "t2HhXgGyoVYGVCUeLC1MpFm9c4VBX9m9mkt", "t2HhXgGyoVYGVCUeLC1MpFm9c4VBX9m9mkt", "t2HhXgGyoVYGVCUeLC1MpFm9c4VBX9m9mkt", "t2HhXgGyoVYGVCUeLC1MpFm9c4VBX9m9mkt", "t2HhXgGyoVYGVCUeLC1MpFm9c4VBX9m9mkt", "t2HhXgGyoVYGVCUeLC1MpFm9c4VBX9m9mkt", "t2HhXgGyoVYGVCUeLC1MpFm9c4VBX9m9mkt", "t2HhXgGyoVYGVCUeLC1MpFm9c4VBX9m9mkt", "t2HhXgGyoVYGVCUeLC1MpFm9c4VBX9m9mkt", "t2HhXgGyoVYGVCUeLC1MpFm9c4VBX9m9mkt", "t2HhXgGyoVYGVCUeLC1MpFm9c4VBX9m9mkt", "t2HhXgGyoVYGVCUeLC1MpFm9c4VBX9m9mkt", "t2HhXgGyoVYGVCUeLC1MpFm9c4VBX9m9mkt", "t2HhXgGyoVYGVCUeLC1MpFm9c4VBX9m9mkt", "t2HhXgGyoVYGVCUeLC1MpFm9c4VBX9m9mkt", "t2HhXgGyoVYGVCUeLC1MpFm9c4VBX9m9mkt", "t2HhXgGyoVYGVCUeLC1MpFm9c4VBX9m9mkt", "t2HhXgGyoVYGVCUeLC1MpFm9c4VBX9m9mkt", "t2HhXgGyoVYGVCUeLC1MpFm9c4VBX9m9mkt", "t2HhXgGyoVYGVCUeLC1MpFm9c4VBX9m9mkt", "t2HhXgGyoVYGVCUeLC1MpFm9c4VBX9m9mkt", "t2HhXgGyoVYGVCUeLC1MpFm9c4VBX9m9mkt", "t2HhXgGyoVYGVCUeLC1MpFm9c4VBX9m9mkt", "t2HhXgGyoVYGVCUeLC1MpFm9c4VBX9m9mkt", "t2HhXgGyoVYGVCUeLC1MpFm9c4VBX9m9mkt", "t2HhXgGyoVYGVCUeLC1MpFm9c4VBX9m9mkt", "t2HhXgGyoVYGVCUeLC1MpFm9c4VBX9m9mkt", "t2HhXgGyoVYGVCUeLC1MpFm9c4VBX9m9mkt", "t2HhXgGyoVYGVCUeLC1MpFm9c4VBX9m9mkt", "t2HhXgGyoVYGVCUeLC1MpFm9c4VBX9m9mkt", "t2HhXgGyoVYGVCUeLC1MpFm9c4VBX9m9mkt", "t2HhXgGyoVYGVCUeLC1MpFm9c4VBX9m9mkt", "t2HhXgGyoVYGVCUeLC1MpFm9c4VBX9m9mkt", "t2HhXgGyoVYGVCUeLC1MpFm9c4VBX9m9mkt", "t2HhXgGyoVYGVCUeLC1MpFm9c4VBX9m9mkt", "t2HhXgGyoVYGVCUeLC1MpFm9c4VBX9m9mkt", "t2HhXgGyoVYGVCUeLC1MpFm9c4VBX9m9mkt", "t2HhXgGyoVYGVCUeLC1MpFm9c4VBX9m9mkt", "t2HhXgGyoVYGVCUeLC1MpFm9c4VBX9m9mkt", "t2HhXgGyoVYGVCUeLC1MpFm9c4VBX9m9mkt", "t2HhXgGyoVYGVCUeLC1MpFm9c4VBX9m9mkt", "t2HhXgGyoVYGVCUeLC1MpFm9c4VBX9m9mkt", "t2HhXgGyoVYGVCUeLC1MpFm9c4VBX9m9mkt", "t2HhXgGyoVYGVCUeLC1MpFm9c4VBX9m9mkt", "t2HhXgGyoVYGVCUeLC1MpFm9c4VBX9m9mkt", "t2HhXgGyoVYGVCUeLC1MpFm9c4VBX9m9mkt", "t2HhXgGyoVYGVCUeLC1MpFm9c4VBX9m9mkt", "t2HhXgGyoVYGVCUeLC1MpFm9c4VBX9m9mkt", "t2HhXgGyoVYGVCUeLC1MpFm9c4VBX9m9mkt", "t2HhXgGyoVYGVCUeLC1MpFm9c4VBX9m9mkt", "t2HhXgGyoVYGVCUeLC1MpFm9c4VBX9m9mkt", "t2HhXgGyoVYGVCUeLC1MpFm9c4VBX9m9mkt", "t2HhXgGyoVYGVCUeLC1MpFm9c4VBX9m9mkt", "t2HhXgGyoVYGVCUeLC1MpFm9c4VBX9m9mkt", "t2HhXgGyoVYGVCUeLC1MpFm9c4VBX9m9mkt", "t2HhXgGyoVYGVCUeLC1MpFm9c4VBX9m9mkt", "t2HhXgGyoVYGVCUeLC1MpFm9c4VBX9m9mkt", "t2HhXgGyoVYGVCUeLC1MpFm9c4VBX9m9mkt", "t2HhXgGyoVYGVCUeLC1MpFm9c4VBX9m9mkt", "t2HhXgGyoVYGVCUeLC1MpFm9c4VBX9m9mkt", "t2HhXgGyoVYGVCUeLC1MpFm9c4VBX9m9mkt", "t2HhXgGyoVYGVCUeLC1MpFm9c4VBX9m9mkt", "t2HhXgGyoVYGVCUeLC1MpFm9c4VBX9m9mkt", "t2HhXgGyoVYGVCUeLC1MpFm9c4VBX9m9mkt", "t2HhXgGyoVYGVCUeLC1MpFm9c4VBX9m9mkt", "t2HhXgGyoVYGVCUeLC1MpFm9c4VBX9m9mkt", "t2HhXgGyoVYGVCUeLC1MpFm9c4VBX9m9mkt", "t2HhXgGyoVYGVCUeLC1MpFm9c4VBX9m9mkt", "t2HhXgGyoVYGVCUeLC1MpFm9c4VBX9m9mkt", "t2HhXgGyoVYGVCUeLC1MpFm9c4VBX9m9mkt", "t2HhXgGyoVYGVCUeLC1MpFm9c4VBX9m9mkt", "t2HhXgGyoVYGVCUeLC1MpFm9c4VBX9m9mkt", "t2HhXgGyoVYGVCUeLC1MpFm9c4VBX9m9mkt", "t2HhXgGyoVYGVCUeLC1MpFm9c4VBX9m9mkt", "t2HhXgGyoVYGVCUeLC1MpFm9c4VBX9m9mkt", "t2HhXgGyoVYGVCUeLC1MpFm9c4VBX9m9mkt", "t2HhXgGyoVYGVCUeLC1MpFm9c4VBX9m9mkt", "t2HhXgGyoVYGVCUeLC1MpFm9c4VBX9m9mkt", "t2HhXgGyoVYGVCUeLC1MpFm9c4VBX9m9mkt", "t2HhXgGyoVYGVCUeLC1MpFm9c4VBX9m9mkt", "t2HhXgGyoVYGVCUeLC1MpFm9c4VBX9m9mkt", "t2HhXgGyoVYGVCUeLC1MpFm9c4VBX9m9mkt", "t2HhXgGyoVYGVCUeLC1MpFm9c4VBX9m9mkt", "t2HhXgGyoVYGVCUeLC1MpFm9c4VBX9m9mkt", "t2HhXgGyoVYGVCUeLC1MpFm9c4VBX9m9mkt", "t2HhXgGyoVYGVCUeLC1MpFm9c4VBX9m9mkt", "t2HhXgGyoVYGVCUeLC1MpFm9c4VBX9m9mkt", "t2HhXgGyoVYGVCUeLC1MpFm9c4VBX9m9mkt", "t2HhXgGyoVYGVCUeLC1MpFm9c4VBX9m9mkt", "t2HhXgGyoVYGVCUeLC1MpFm9c4VBX9m9mkt", "t2HhXgGyoVYGVCUeLC1MpFm9c4VBX9m9mkt"] }]
