@@ -4,7 +4,7 @@
 set -e
 DIR=$(cd "$(dirname "$0")" && pwd)
 PEER=$1
-[[ "$PEER" =~ ^([A-Za-z0-9.-]+|\[[0-9A-Fa-f:]+\]):[0-9]+$ ]] || { echo "Укажите адрес узла сети: ./start.sh IP:18233"; exit 1; }
+[[ "$PEER" =~ ^[A-Za-z0-9.-]+:[0-9]+$ ]] || { echo "Укажите адрес узла сети: ./start.sh IP:18233"; exit 1; }
 command -v curl >/dev/null || { echo "Установите curl"; exit 1; }
 MINE=${MINE:-true}
 W=$HOME/bellira-wallet
