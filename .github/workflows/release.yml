@@ -26,7 +26,7 @@ jobs:
           N=bellira-$GITHUB_REF_NAME-linux-x86_64
           mkdir $N
           cp node/target/release/zebrad wallet/target/release/bellira $N/
-          cp start.sh bellira.toml genesis.txt README.md $N/
+          cp setup.sh seed.txt start.sh bellira.toml genesis.txt README.md $N/
           cp node/LICENSE-MIT node/LICENSE-APACHE $N/
           tar czf $N.tar.gz $N
           sha256sum $N.tar.gz > $N.tar.gz.sha256
