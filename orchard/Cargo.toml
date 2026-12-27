@@ -6,6 +6,9 @@ edition = "2021"
 [workspace]
 
 [dependencies]
+zip32 = "0.3"
+bip32 = { version = "0.6", features = ["secp256k1"] }
+bip39 = "2"
 orchard = "=0.17.0"
 shardtree = "0.8"
 incrementalmerkletree = "0.9"
