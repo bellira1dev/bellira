@@ -12,6 +12,7 @@ disable_pow = false
 lockbox_disbursements = []
  
 [network.testnet_parameters.activation_heights]
+"NU6.2" = 44
 NU5 = 1
 
 [mining]
