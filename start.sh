@@ -9,8 +9,12 @@ command -v curl >/dev/null || { echo "Установите curl"; exit 1; }
 MINE=${MINE:-true}
 W=$HOME/bellira-wallet
 mkdir -p "$W" && chmod 700 "$W"
-[ -f "$W/wallet.json" ] || "$DIR/bellira" new "$W/wallet.json"
-ADDR=$("$DIR/bellira" address)
+if [ -f "$W/wallet.gpg" ]; then
+  ADDR=$(cat "$W/address.txt")
+else
+  [ -f "$W/wallet.json" ] || "$DIR/bellira" new "$W/wallet.json"
+  ADDR=$("$DIR/bellira" address)
+fi
 sed -e "s/^miner_address *=.*/miner_address = \"$ADDR\"/" \
     -e "s/^internal_miner *=.*/internal_miner = $MINE/" \
     -e "s/^initial_testnet_peers *=.*/initial_testnet_peers = [\"$PEER\"]/" \

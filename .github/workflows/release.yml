@@ -32,6 +32,7 @@ jobs:
           cp orchard/target/release/{onew,shield,obalance,ospend} $N/
           cp start.sh bellira.toml genesis.txt README.md $N/
           cp node/LICENSE-MIT node/LICENSE-APACHE $N/
+          cp wallet.sh $N/
           tar czf $N.tar.gz $N
           sha256sum $N.tar.gz > $N.tar.gz.sha256
       - name: Publish
