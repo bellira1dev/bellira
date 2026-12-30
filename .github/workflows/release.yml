@@ -29,7 +29,7 @@ jobs:
           N=bellira-$GITHUB_REF_NAME-linux-x86_64
           mkdir $N
           cp node/target/release/zebrad wallet/target/release/bellira $N/
-          cp orchard/target/release/{onew,shield,obalance,ospend} $N/
+          cp orchard/target/release/{seed,onew,shield,obalance,ospend} $N/
           cp start.sh bellira.toml genesis.txt README.md $N/
           cp node/LICENSE-MIT node/LICENSE-APACHE $N/
           cp wallet.sh $N/
