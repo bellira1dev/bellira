@@ -1,6 +1,6 @@
-// bellira-wallet new | restore | address | balance
+// bellira-wallet new | restore | address | balance | send
 use bellira_orchard::wallet_crypto::{ask_password, load_encrypted, save_encrypted};
-use bellira_orchard::chain;
+use bellira_orchard::{chain, send};
 use bip39::Mnemonic;
 use orchard::keys::{FullViewingKey, Scope, SpendingKey};
 use ripemd::Ripemd160;
@@ -100,13 +100,26 @@ fn run() -> Res<()> {
             println!("Скрытый:   {}", chain::show(hidden));
             Ok(())
         }
+        Some("send") => {
+            let args: Vec<String> = std::env::args().skip(2).collect();
+            if args.len() != 2 {
+                return Err("использование: send АДРЕС СУММА".into());
+            }
+            send::script_for(&args[0])?;
+            let amount = send::parse_amount(&args[1])?;
+            let text = load_encrypted(&path, &ask_password()?)?;
+            let phrase = Mnemonic::parse(&text).map_err(err)?;
+            let (open, _) = addresses(&phrase)?;
+            let sk = send::open_key(&phrase.to_seed(""))?;
+            send::send(&open, &sk, &args[0], amount)
+        }
         Some("address") => {
             let text = load_encrypted(&path, &ask_password()?)?;
             let (open, hidden) = addresses(&Mnemonic::parse(&text).map_err(err)?)?;
             println!("Открытый адрес: {open}\nСкрытый адрес: {hidden}");
             Ok(())
         }
-        _ => Err("команды: new | restore | address | balance".into()),
+        _ => Err("команды: new | restore | address | balance | send".into()),
     }
 }
 
