@@ -23,7 +23,7 @@ fn main() {
     let dir = format!("{}/bellira-wallet", std::env::var("HOME").unwrap());
     let open_path = format!("{dir}/wallet.json");
     let hidden_path = format!("{dir}/orchard_wallet.json");
-    for p in [&open_path, &hidden_path] {
+    for p in [&open_path, &hidden_path, &format!("{dir}/wallet.gpg"), &format!("{dir}/seed.enc")] {
         if std::path::Path::new(p).exists() {
             eprintln!("Уже есть {p}. Переименуйте его, затирать не буду.");
             std::process::exit(1);
